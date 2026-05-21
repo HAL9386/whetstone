@@ -58,8 +58,10 @@ Based on Martin Fowler's *Refactoring* (2nd Edition).
 |-------|----------|
 | [plantuml](skills/plantuml/) | Creating or debugging PlantUML diagrams |
 | [ddg-search](skills/ddg-search/) | Web search without API keys, platform-specific search |
+| [naming](skills/naming/) | Naming a repo, CLI tool, library, or branded product |
 
 → [Tooling guide](docs/tooling.md)
+→ [Standalone prompts](prompts/) — copy and paste into any LLM
 
 ## License
 
