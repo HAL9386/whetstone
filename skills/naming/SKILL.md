@@ -17,15 +17,10 @@ description: Use when naming a repo, CLI tool, open-source library, or branded p
    - **隐喻层**：它暗示这个工具做什么？
    - **文化共鸣**：开发者看到后会联想到什么？
 
-3. 从以下词库中匹配隐喻层最贴切的候选：
-
-   | 类别 | 词 |
-   |------|-----|
-   | 工艺/材料 | forge、anvil、whetstone、chisel、lathe、quench、temper、burnish |
-   | 自然/地理 | ridge、mesa、delta、shoal、flint、bedrock、vein |
-   | 动作/过程 | brew、spawn、weave、distill、refine、harvest、render |
-   | 机械/结构 | hook、socket、gear、jig、ratchet、pivot、fulcrum、cam |
-   | 生物/有机 | graft、tendril、mycelium、root、bud |
+3. 基于第2步的三层分析，自由推导候选名字：
+   - 核心隐喻是什么？（从描述中提取，不限于任何词库）
+   - 这个隐喻能联想到哪些词？
+   - 用好名字标准筛选：单词、可发音、可搜索、隐喻贴切
 
 4. 输出格式：
 
@@ -35,6 +30,18 @@ description: Use when naming a repo, CLI tool, open-source library, or branded p
    **备选：**
    - `name1` — [一句话说明]
    - `name2` — [一句话说明]
+
+## 灵感参考
+
+以下词汇展示目标审美风格，不构成候选集约束：
+
+| 类别 | 词 |
+|------|-----|
+| 工艺/材料 | forge、anvil、whetstone、chisel、lathe、quench、temper、burnish |
+| 自然/地理 | ridge、mesa、delta、shoal、flint、bedrock、vein |
+| 动作/过程 | brew、spawn、weave、distill、refine、harvest、render |
+| 机械/结构 | hook、socket、gear、jig、ratchet、pivot、fulcrum、cam |
+| 生物/有机 | graft、tendril、mycelium、root、bud |
 
 ## 好名字标准
 
