@@ -19,6 +19,7 @@ description: Use when user needs to create, write, or debug PlantUML diagrams �
 | 系统模块、接口依赖 | 组件图 | [component-diagram.md](references/component-diagram.md) |
 | 软件部署到硬件节点 | 部署图 | [deployment-diagram.md](references/deployment-diagram.md) |
 | 状态机、生命周期 | 状态图 | [state-diagram.md](references/state-diagram.md) |
+| 实体关系、数据库设计 | ER 图 | [er-diagram.md](references/er-diagram.md) |
 
 ## 通用语法规则
 
@@ -40,27 +41,23 @@ description: Use when user needs to create, write, or debug PlantUML diagrams �
 
 ## 花括号格式（强制，所有图类型适用）
 
-PlantUML 解析器对花括号位置敏感，**左花括号 `{` 和右花括号 `}` 必须各自单独占一行**，不得与声明写在同一行，否则导致渲染失败。
+PlantUML 解析器对花括号位置敏感，**`{` 与 `}` 不能在同一行**。规则类似 Java：左花括号 `{` 与声明同行，右花括号 `}` 单独占一行。
 
 适用于所有含子元素的复合声明：`package`、`state`、`class`、`object`、`node`、`component`、`map`、`namespace`、`partition`、`folder`、`frame`、`cloud`、`database`、`artifact`、`card`、`hexagon`、`queue`、`rectangle` 等。
 
 ```
-' ✅ 正确
-state A
-{
-  state X
-  {
+' ✅ 正确（{ 与声明同行，} 单独占一行）
+state A {
+  state X {
   }
 }
 
-package "My Package"
-{
-  class MyClass
-  {
+package "My Package" {
+  class MyClass {
   }
 }
 
-' ❌ 错误（导致渲染失败）
+' ❌ 错误（{ } 在同一行，导致渲染失败）
 state A {
   state X { }
 }
@@ -72,7 +69,7 @@ package "My Package" { }
 
 | 错误 | 修正 |
 |------|------|
-| 花括号与声明同行 | `{` 和 `}` 必须各自单独占一行（见上方约束） |
+| `{` 和 `}` 写在同一行 | `}` 必须单独占一行，`{` 与声明同行 |
 | 含空格的名称未加引号 | 用 `"名称"` 包裹，或用 `as` 定义别名 |
 | 箭头方向混乱 | 在箭头中加 `-left-`/`-right-` 显式指定 |
 | 中文名称换行 | 用 `\n` 手动换行 |
